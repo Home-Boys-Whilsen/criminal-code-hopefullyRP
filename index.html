@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Nexotis Criminal Code</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Nexotis Criminal Code</h1>
+
+  <!-- PASAL A -->
+  <div class="accordion">
+    <button class="accordion-header">Pasal A - Lalu Lintas</button>
+    <div class="accordion-body">
+
+      <label class="item">
+        <input type="checkbox" data-denda="50000" data-penjara="0" data-impound="1">
+        <div>
+          <strong>A01 - Berkendara tanpa SIM</strong>
+          <p>Denda: $50000 | Penjara: 0 bulan | Impound: 1 hari</p>
+        </div>
+      </label>
+
+      <label class="item">
+        <input type="checkbox" data-denda="90000" data-penjara="5" data-impound="1">
+        <div>
+          <strong>A02 - Berkendara ugal-ugalan</strong>
+          <p>Denda: $90000 | Penjara: 5 bulan | Impound: 1 hari</p>
+        </div>
+      </label>
+
+      <label class="item">
+        <input type="checkbox" data-denda="35000" data-penjara="0" data-impound="1">
+        <div>
+          <strong>A03 - Parkir sembarangan</strong>
+          <p>Denda: $35000 | Penjara: 0 bulan | Impound: 1 hari</p>
+        </div>
+      </label>
+
+    </div>
+  </div>
+
+  <!-- PASAL B -->
+  <div class="accordion">
+    <button class="accordion-header">Pasal B - Pelanggaran Umum</button>
+    <div class="accordion-body">
+      <p style="color:#9fb4ff;">(Isi sendiri pasal B)</p>
+    </div>
+  </div>
+
+  <!-- PASAL C -->
+  <div class="accordion">
+    <button class="accordion-header">Pasal C - Kejahatan Properti</button>
+    <div class="accordion-body"></div>
+  </div>
+
+  <!-- PASAL D -->
+  <div class="accordion">
+    <button class="accordion-header">Pasal D - Narkotika</button>
+    <div class="accordion-body"></div>
+  </div>
+
+  <!-- PASAL E -->
+  <div class="accordion">
+    <button class="accordion-header">Pasal E - Senjata & Barang Terlarang</button>
+    <div class="accordion-body"></div>
+  </div>
+
+  <!-- PASAL F -->
+  <div class="accordion">
+    <button class="accordion-header">Pasal F - Kejahatan & Terorisme</button>
+    <div class="accordion-body"></div>
+  </div>
+
+  <button id="reset">Reset</button>
+
+  <div class="result">
+    <h3>Pelanggaran yang Dipilih:</h3>
+    <p>Total Denda: $<span id="totalDenda">0</span></p>
+    <p>Total Penjara: <span id="totalPenjara">0</span> bulan</p>
+    <p>Total Impound: <span id="totalImpound">0</span> hari</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
